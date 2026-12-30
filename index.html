@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demostración interactiva de una experiencia narrativa sobre transformación organizacional.">
+  <title>Encuentro de Transformación</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <div class="demo-ribbon" role="status">
+    <span class="demo-dot" aria-hidden="true"></span>
+    DEMOSTRACIÓN — sitio prototipo, sin recolección de datos
+  </div>
+
+  <header class="topbar" id="top">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span class="brand-copy">
+        <strong id="brandName">Encuentro de Transformación</strong>
+        <small id="brandTagline">Construimos el siguiente capítulo</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainMenu" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="mainMenu" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#porque">Por qué</a>
+      <a href="#como">Cómo</a>
+      <a href="#participa">Tu papel</a>
+      <a href="#encuentro">Encuentro</a>
+      <a href="#perspectiva">Perspectiva</a>
+      <a href="#compromiso">Compromiso</a>
+      <a href="#inscripcion">Inscríbete</a>
+    </nav>
+  </header>
+
+  <div class="progress-track" aria-hidden="true"><div class="progress-bar" id="progressBar"></div></div>
+
+  <main id="main">
+    <section class="hero section-observe" id="inicio" data-stage="Descubro">
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Demostración interactiva · Experiencia colectiva</p>
+          <h1 id="heroTitle">La transformación empieza con una decisión.</h1>
+          <p class="hero-lead" id="heroLead">Una invitación para descubrir, comprender y construir juntos nuevas formas de trabajar.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#porque">Comenzar la experiencia <span aria-hidden="true">↓</span></a>
+            <button class="text-button" type="button" id="startReflection">Empieza por una reflexión</button>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Ilustración abstracta de transformación colectiva">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="people-cluster">
+            <span class="person person-a"></span>
+            <span class="person person-b"></span>
+            <span class="person person-c"></span>
+            <span class="person person-d"></span>
+          </div>
+          <div class="visual-card">
+            <span>Ideas que conectan</span>
+            <strong id="heroStat">Personas + propósito</strong>
+          </div>
+        </div>
+      </div>
+      <div class="journey" aria-label="Secuencia de la experiencia">
+        <span class="active">Descubro</span><i></i><span>Comprendo</span><i></i><span>Reflexiono</span><i></i><span>Participo</span><i></i><span>Me comprometo</span>
+      </div>
+    </section>
+
+    <section class="section section-observe" id="porque" data-stage="Comprendo">
+      <div class="section-heading reveal">
+        <p class="section-number">01 · Comprendo</p>
+        <h2>¿Por qué necesitamos transformar?</h2>
+        <p>Porque el futuro no se espera: se diseña a partir de las decisiones que tomamos hoy.</p>
+      </div>
+      <div class="reason-grid">
+        <article class="reason-card reveal">
+          <span class="card-icon icon-orange" aria-hidden="true">↗</span>
+          <h3>Avanzar juntos</h3>
+          <p>La transformación cobra fuerza cuando todas las personas pueden aportar desde su contexto.</p>
+        </article>
+        <article class="reason-card reveal">
+          <span class="card-icon icon-purple" aria-hidden="true">✦</span>
+          <h3>Crear valor</h3>
+          <p>Las nuevas formas de trabajar deben conectar propósito, confianza y resultados.</p>
+        </article>
+        <article class="reason-card reveal">
+          <span class="card-icon icon-turquoise" aria-hidden="true">◎</span>
+          <h3>Aprender siempre</h3>
+          <p>Escuchar, probar y ajustar convierte los desafíos en capacidades colectivas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-observe" id="como" data-stage="Comprendo">
+      <div class="section-heading reveal">
+        <p class="section-number">02 · Comprendo</p>
+        <h2>¿Cómo ocurre la transformación?</h2>
+        <p>Explora un modelo sencillo para pasar de la intención a la acción cotidiana.</p>
+      </div>
+      <div class="accordion" id="transformationAccordion">
+        <article class="accordion-item reveal">
+          <h3><button type="button" aria-expanded="true" aria-controls="panel-1" id="button-1"><span><b>1</b> Tomar conciencia</span><span class="accordion-icon" aria-hidden="true">−</span></button></h3>
+          <div class="accordion-panel" id="panel-1" role="region" aria-labelledby="button-1"><p>Reconocemos nuestra realidad, nuestras oportunidades y aquello que necesitamos cambiar.</p></div>
+        </article>
+        <article class="accordion-item reveal">
+          <h3><button type="button" aria-expanded="false" aria-controls="panel-2" id="button-2"><span><b>2</b> Compartir perspectiva</span><span class="accordion-icon" aria-hidden="true">+</span></button></h3>
+          <div class="accordion-panel" id="panel-2" role="region" aria-labelledby="button-2" hidden><p>Escuchamos voces diversas para ampliar la comprensión y generar mejores decisiones.</p></div>
+        </article>
+        <article class="accordion-item reveal">
+          <h3><button type="button" aria-expanded="false" aria-controls="panel-3" id="button-3"><span><b>3</b> Diseñar el siguiente paso</span><span class="accordion-icon" aria-hidden="true">+</span></button></h3>
+          <div class="accordion-panel" id="panel-3" role="region" aria-labelledby="button-3" hidden><p>Convertimos una idea compartida en una acción concreta, observable y posible de medir.</p></div>
+        </article>
+        <article class="accordion-item reveal">
+          <h3><button type="button" aria-expanded="false" aria-controls="panel-4" id="button-4"><span><b>4</b> Aprender y repetir</span><span class="accordion-icon" aria-hidden="true">+</span></button></h3>
+          <div class="accordion-panel" id="panel-4" role="region" aria-labelledby="button-4" hidden><p>Cada avance genera aprendizaje. Ajustamos, celebramos y continuamos construyendo.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-observe role-section" id="participa" data-stage="Participo">
+      <div class="section-heading reveal">
+        <p class="section-number">03 · Participo</p>
+        <h2>¿Cuál es tu papel?</h2>
+        <p>Selecciona cómo quieres contribuir hoy.</p>
+      </div>
+      <div class="role-options" role="radiogroup" aria-label="Selecciona tu forma de participar">
+        <button class="role-card" type="button" role="radio" aria-checked="false" data-role="Escucho y conecto">
+          <span class="role-symbol" aria-hidden="true">01</span>
+          <strong>Escucho y conecto</strong>
+          <small>Reconozco perspectivas</small>
+        </button>
+        <button class="role-card" type="button" role="radio" aria-checked="false" data-role="Propongo y exploro">
+          <span class="role-symbol" aria-hidden="true">02</span>
+          <strong>Propongo y exploro</strong>
+          <small>Imagino posibilidades</small>
+        </button>
+        <button class="role-card" type="button" role="radio" aria-checked="false" data-role="Actúo y acompañó">
+          <span class="role-symbol" aria-hidden="true">03</span>
+          <strong>Actúo y acompaño</strong>
+          <small>Concreto acciones</small>
+        </button>
+      </div>
+      <p class="dynamic-message" id="roleMessage" aria-live="polite">Tu manera de participar también puede ser de transformación.</p>
+    </section>
+
+    <section class="section section-observe" id="encuentro" data-stage="Reflexiono">
+      <div class="section-heading reveal">
+        <p class="section-number">04 · Reflexiono</p>
+        <h2>¿Qué viviremos durante el encuentro?</h2>
+        <p>Un recorrido diseñado para convertir ideas en conversación y conversación en compromiso.</p>
+      </div>
+      <div class="agenda" id="agenda"></div>
+    </section>
+
+    <section class="section section-observe perspective-section" id="perspectiva" data-stage="Reflexiono">
+      <div class="perspective-copy reveal">
+        <p class="section-number">05 · Reflexiono</p>
+        <h2>Expresa tu perspectiva</h2>
+        <p>Una pregunta para activar una conversación abierta:</p>
+        <blockquote id="perspectiveQuestion">«¿Qué pequeña acción podría generar un gran cambio en nuestra forma de trabajar?»</blockquote>
+      </div>
+      <div class="perspective-input reveal">
+        <label for="perspectiveText">Tu respuesta</label>
+        <textarea id="perspectiveText" maxlength="280" rows="5" placeholder="Escribe aquí tu idea..."></textarea>
+        <div class="field-footer"><span id="perspectiveCount">0 / 280</span><button type="button" class="text-button" id="savePerspective">Guardar para compartir</button></div>
+        <p class="privacy-note">Se guarda solo en este navegador. No se envía a ningún servidor.</p>
+        <p class="saved-message" id="savedMessage" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section section-observe commitment-section" id="compromiso" data-stage="Me comprometo">
+      <div class="section-heading reveal">
+        <p class="section-number">06 · Me comprometo</p>
+        <h2>La transformación empieza con una decisión.</h2>
+        <p>¿Qué acción concreta estás dispuesto a realizar para contribuir a nuestra transformación?</p>
+      </div>
+      <div class="commitment-builder reveal">
+        <div class="commitment-form">
+          <label for="commitmentText">Escribe tu compromiso</label>
+          <textarea id="commitmentText" maxlength="180" rows="4" placeholder="Me comprometo a..."></textarea>
+          <span class="character-count" id="commitmentCount">0 / 180</span>
+
+          <fieldset>
+            <legend>Selecciona una dimensión</legend>
+            <div class="dimension-options">
+              <label><input type="radio" name="dimension" value="Personas" checked><span>Personas</span></label>
+              <label><input type="radio" name="dimension" value="Cultura"><span>Cultura</span></label>
+              <label><input type="radio" name="dimension" value="Procesos"><span>Procesos</span></label>
+              <label><input type="radio" name="dimension" value="Tecnología"><span>Tecnología</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="card-preview-wrap">
+          <div class="commitment-card" id="commitmentCard" role="img" aria-label="Vista previa de tu tarjeta de compromiso">
+            <div class="card-orb orb-orange"></div>
+            <div class="card-orb orb-purple"></div>
+            <div class="card-orb orb-turquoise"></div>
+            <p class="card-kicker">MI COMPROMISO CON LA TRANSFORMACIÓN</p>
+            <div class="card-rule"></div>
+            <p class="card-text" id="cardText">Escribe aquí el compromiso que quieres asumir.</p>
+            <div class="card-footer">
+              <span id="cardDimension">PERSONAS</span>
+              <strong>Transformar es construir juntos</strong>
+            </div>
+          </div>
+          <button class="button button-primary download-button" type="button" id="downloadCard">Descargar compromiso como imagen</button>
+          <p class="privacy-note">La imagen se crea en este dispositivo y no se comparte automáticamente.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-observe inscription-section" id="inscripcion" data-stage="Me comprometo">
+      <div class="inscription-card reveal">
+        <div>
+          <p class="section-number">07 · Participa</p>
+          <h2>Sé parte de la transformación.</h2>
+          <p>Únete al encuentro y convierte tu compromiso en acción colectiva.</p>
+        </div>
+        <dl class="event-details">
+          <div><dt>Fecha</dt><dd id="eventDate">Por definir</dd></div>
+          <div><dt>Horario</dt><dd id="eventTime">Por definir</dd></div>
+          <div><dt>Lugar</dt><dd id="eventPlace">Por definir</dd></div>
+          <div><dt>Modalidad</dt><dd id="eventMode">Por definir</dd></div>
+          <div><dt>Público</dt><dd id="eventAudience">Equipos y personas interesadas</dd></div>
+        </dl>
+        <button class="button button-light" type="button" id="registerButton">Abrir inscripción</button>
+        <p class="registration-note" id="registrationNote">Demostración: configura el enlace de Microsoft Forms en config.js.</p>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-top" type="button" id="backTop" aria-label="Volver al inicio">↑</button>
+
+  <footer>
+    <p id="footerName">Encuentro de Transformación</p>
+    <p>Prototipo demostrativo · No recoge ni transmite respuestas</p>
+  </footer>
+
+  <script src="./config.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
